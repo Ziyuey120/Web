@@ -573,3 +573,43 @@ h3 {
   color: green;
   font-weight: bold;
 }
+
+/*Account: mobile version*/
+@media (max-width: 600px) {
+  .account-container {
+    padding: 30px 0;
+  }
+
+  .profile-card {
+    flex-direction: column;
+    gap: 16px;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .profile-info {
+    width: 100%;
+  }
+
+  .profile-info h2 {
+    justify-content: center;
+    margin: 0 0 16px;
+  }
+
+  .profile-info p,
+  .profile-info p a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .profile-info p {
+    margin: 0 0 10px;
+  }
+
+  .profile-info button {
+    margin-top: 10px;
+    padding: 12px 24px;
+  }
+}
